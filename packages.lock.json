@@ -2,6 +2,17 @@
   "version": 1,
   "dependencies": {
     ".NETStandard,Version=v2.1": {
+      "al3ks1sCore": {
+        "type": "Direct",
+        "requested": "[0.1.2, )",
+        "resolved": "0.1.2",
+        "contentHash": "R4GQSvV5xXxtPt2uqjWHrOFuJ2at89xFoBtsFM36aO9ABdms5wmac5Lf7oKlURuCMnpcI/SKoHVweFzH5Kjv3A==",
+        "dependencies": {
+          "BepInEx.Core": "5.4.21",
+          "HarmonyX": "2.9.0",
+          "UnityEngine.Modules": "6000.0.50"
+        }
+      },
       "BepInEx.Analyzers": {
         "type": "Direct",
         "requested": "[1.0.8, )",
@@ -16,6 +27,17 @@
         "dependencies": {
           "BepInEx.BaseLib": "5.4.20",
           "HarmonyX": "2.7.0"
+        }
+      },
+      "BepInExUtilities": {
+        "type": "Direct",
+        "requested": "[0.1.1, )",
+        "resolved": "0.1.1",
+        "contentHash": "ZoEkvSe0uzHv+PQrr63T7blzDnvRtapZCQRyQZJwyGfznDVgcl8NgTrJav8npT8WeUkbULMKohlUXFM7PkBp/w==",
+        "dependencies": {
+          "BepInEx.Core": "5.4.21",
+          "HarmonyX": "2.9.0",
+          "UnityEngine.Modules": "6000.0.50"
         }
       },
       "Hamunii.BepInEx.AutoPlugin": {
@@ -99,6 +121,17 @@
         "requested": "[*-*, )",
         "resolved": "1.2.0-silksong1.1.33502",
         "contentHash": "GDjvQejVUzSPYhdj3I9eMWXK12P6f+hMzOYF8Jczj57d1ZZTQgUBc2P4AIQC4vC+1nzU+1JuRnsI+TsiK8F+Rw=="
+      },
+      "Silksong.I18N": {
+        "type": "Direct",
+        "requested": "[1.1.1, )",
+        "resolved": "1.1.1",
+        "contentHash": "aRtHyOV1Y2Ar8FPn4/lSrG0MnKKh/T2ES8kNw+mPkkYmB2y12IIlihCgyTvV1vsly83pdCkuOpyJO6urGxPt8A==",
+        "dependencies": {
+          "BepInEx.Core": "5.4.21",
+          "HarmonyX": "2.9.0",
+          "UnityEngine.Modules": "6000.0.50"
+        }
       },
       "Silksong.PrepatcherPlugin": {
         "type": "Direct",
