@@ -1,7 +1,5 @@
 # Silken Sisters - Playtest version
 
-#### /!\ Disclaimer : Expect the mod to be broken in some parts as it is a test version. Please report any issue you find at https://github.com/al3ks1s/SilkenSisters/issues
-
 A Hollow Knight: Silksong mod adding a memory fight featuring both Lace and Phantom together.
 
 To access the fight you need to:
@@ -15,9 +13,11 @@ For now, the bosses have their vanilla behaviors, there will be changes on that 
 
 ## Manual installation
 
-### Manual Installation is not recommended due to the dependencies needed by the mod. Use Thunderstore, r2modman or Gale to install the mod with minimal issues.
+### Manual Installation is not recommended due to the dependencies needed by the mod. Use r2modman, Gale or Cogfly to install the mod with minimal issues.
 
 This mod requires the following mods to function: 
+- [al3ks1sCore](https://thunderstore.io/c/hollow-knight-silksong/p/MonoDetour/MonoDetour/)
+- [BepinExUtilities](https://thunderstore.io/c/hollow-knight-silksong/p/MonoDetour/MonoDetour/)
 - [BepinEx version](https://thunderstore.io/c/hollow-knight-silksong/p/BepInEx/BepInExPack_Silksong/)
 - [FSMUtils](https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/FsmUtil/)
 - [I18N](https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/I18N/)
