@@ -8,6 +8,7 @@ registries:
 updates:
   - directory: /
     package-ecosystem: nuget
+    registries: "*"
     ignore:
       - dependency-name: BepInEx.Core
       - dependency-name: HarmonyX
