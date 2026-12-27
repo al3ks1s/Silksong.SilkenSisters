@@ -1,14 +1,7 @@
 version: 2
-registries:
-  silksong_modding:
-    type: nuget-feed
-    url: https://git.silksong-modding.org/api/packages/silksong-modding/nuget/index.json
-    username: al3ks1s
-    password: ${{ secrets.SILKSONG_MODDING_PACKAGES_UPSTREAM }}
 updates:
   - directory: /
     package-ecosystem: nuget
-    registries: "*"
     ignore:
       - dependency-name: BepInEx.Core
       - dependency-name: HarmonyX
