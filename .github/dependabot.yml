@@ -1,4 +1,10 @@
-version: 2    
+version: 2
+registries:
+  silksong_modding:
+    type: git
+    url: https://git.silksong-modding.org/silksong-modding/-/packages
+    username: al3ks1s
+    password: ${{ secrets.SILKSONG_MODDING_PACKAGES_UPSTREAM }}
 updates:
   - directory: /
     package-ecosystem: nuget
