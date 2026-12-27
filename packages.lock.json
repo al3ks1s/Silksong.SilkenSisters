@@ -4,9 +4,9 @@
     ".NETStandard,Version=v2.1": {
       "al3ks1sCore": {
         "type": "Direct",
-        "requested": "[0.1.2, )",
-        "resolved": "0.1.2",
-        "contentHash": "R4GQSvV5xXxtPt2uqjWHrOFuJ2at89xFoBtsFM36aO9ABdms5wmac5Lf7oKlURuCMnpcI/SKoHVweFzH5Kjv3A==",
+        "requested": "[0.1.3, )",
+        "resolved": "0.1.3",
+        "contentHash": "XxwokULfjqT3ksCtdgRWNqMirYaI/rdv1Wt0G4T54rDBThDLpx7RT0ZtJPzIRLk79++RfF4vlnxrc9PA4YJQag==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",

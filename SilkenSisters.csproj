@@ -21,8 +21,10 @@
 		<RepositoryUrl>https://github.com/al3ks1s/Silksong.SilkenSisters</RepositoryUrl>
 	</PropertyGroup>
 	<ItemGroup>
+		<PackageReference Include="al3ks1sCore" Version="0.1.3" />
 		<PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
 		<PackageReference Include="BepInEx.Core" Version="5.4.21" />
+		<PackageReference Include="BepInExUtilities" Version="0.1.1" />
 		<PackageReference Include="HarmonyX" Version="2.9.0" />
 		<PackageReference Include="Harmonize" Version="1.0.6" PrivateAssets="all" />
 		<PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.1.0" PrivateAssets="all" />
@@ -31,6 +33,7 @@
 		<PackageReference Include="Silksong.DataManager" Version="1.2.2" />
 		<PackageReference Include="Silksong.FilteredLogs" Version="1.1.0" />
 		<PackageReference Include="Silksong.FsmUtil" Version="0.3.17" />
+		<PackageReference Include="Silksong.I18N" Version="1.1.1" />
 		<PackageReference Include="Silksong.PrepatcherPlugin" Version="2.0.0" />
 		<PackageReference Include="Silksong.UnityHelper" Version="1.2.0" />
 		<PackageReference Include="UnityEngine.Modules" Version="6000.0.61" IncludeAssets="compile" />
@@ -41,6 +44,13 @@
 		<Folder Remove="thunderstore/temp;thunderstore/dist" />
 		<None Include="README.md" Pack="True" PackagePath="README.md" />
 		<None Include="thunderstore/icon.png" Pack="True" PackagePath="icon.png" />
+	</ItemGroup>
+
+	<!-- Gather all assets in the project -->
+	<ItemGroup>
+		<Assets Include="Assets/**/*" LocalDir="Assets" PackDir="plugins/Assets">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Assets>
 	</ItemGroup>
 
 	<Target Name="PackageMod" AfterTargets="PostBuildEvent">
@@ -57,6 +67,8 @@
 		<RemoveDir Directories="$(ThunderstoreDir)/temp;$(ThunderstoreDir)/dist" />
 		<MakeDir Directories="$(ThunderstoreDir)/temp" />
 		<Copy SourceFiles="@(Binaries)" DestinationFolder="$(ThunderstoreDir)/temp/%(Binaries.PackDir)" />
+		<Copy SourceFiles="@(Assets)" DestinationFolder="$(ThunderstoreDir)/temp/%(Assets.PackDir)/%(Assets.RecursiveDir)" />
+
 		<PropertyGroup>
 			<ThunderstorePkgVersion>$([System.String]::Copy($(Version)).Split('-')[0])</ThunderstorePkgVersion>
 		</PropertyGroup>
@@ -75,5 +87,7 @@
 		</PropertyGroup>
 		<Message Importance="high" Text="Copying plugin files to $(Destination)" />
 		<Copy SourceFiles="@(Binaries)" DestinationFolder="$(Destination)/al3ks1s-$(AssemblyTitle)/%(Binaries.LocalDir)" Condition="'$(Destination)' != '' And Exists('$(Destination)')" />
+		<Copy SourceFiles="@(Assets)" DestinationFolder="$(Destination)/al3ks1s-$(AssemblyTitle)/%(Assets.LocalDir)/%(Assets.RecursiveDir)" Condition="'$(Destination)' != '' And Exists('$(Destination)')" />
+
 	</Target>
 </Project>
