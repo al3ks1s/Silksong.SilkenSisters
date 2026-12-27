@@ -1419,7 +1419,7 @@ namespace SilkenSisters.Behaviors
 
         private void KnockOutHornet()
         {
-            StartCoroutine(HeroController.instance.Die(true, false));
+            StartCoroutine(HeroController.instance.Die(true, HeroController.DeathTypes.Normal));
         }
 
         private void SetLaceMet()

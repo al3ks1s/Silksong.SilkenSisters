@@ -4,9 +4,9 @@
     ".NETStandard,Version=v2.1": {
       "al3ks1sCore": {
         "type": "Direct",
-        "requested": "[0.1.1, )",
-        "resolved": "0.1.1",
-        "contentHash": "PeyRIigdYCQiBDhoq89WoVr+Vz8MNn6ZQiDepmrSfpEwIozXdj/bfE8LA8J+WVhEwk5VnZsFRfIudhyuk2vcXA==",
+        "requested": "[0.1.3, )",
+        "resolved": "0.1.3",
+        "contentHash": "XxwokULfjqT3ksCtdgRWNqMirYaI/rdv1Wt0G4T54rDBThDLpx7RT0ZtJPzIRLk79++RfF4vlnxrc9PA4YJQag==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
@@ -59,15 +59,15 @@
       },
       "Silksong.AssetHelper": {
         "type": "Direct",
-        "requested": "[1.3.1, )",
-        "resolved": "1.3.1",
-        "contentHash": "ZllCZa4qJZfDgTzUNmUHJ6trmxIyJecR4dRdhsphp/bjpmLPPve6cJca3DIBdcOzy8hLgdf3lf8QXgD1k81odQ==",
+        "requested": "[1.3.3, )",
+        "resolved": "1.3.3",
+        "contentHash": "ZpMaOg4flzT97LSj3VX+3jrccLpdMRtBBk/YPfcsU8nqjBQY0m77n0BdfNtzlw2Hmu8Kkif+ulQldiear1uqCg==",
         "dependencies": {
           "AssetHelperLib": "0.12.1",
-          "AssetsTools.NET": "3.0.4",
+          "AssetsTools.NET": "3.0.6",
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
-          "MonoDetour": "0.7.13",
+          "MonoDetour": "0.7.19",
           "UnityEngine.Modules": "6000.0.50"
         }
       },
@@ -96,9 +96,9 @@
       },
       "Silksong.FsmUtil": {
         "type": "Direct",
-        "requested": "[0.3.16, )",
-        "resolved": "0.3.16",
-        "contentHash": "womtQzOnW1UOHrqc+QSWANoJ5X55M7FmpLq8k9parVoOzpYikAOyf7d1Z5jmA/B1SVnk9HeUnQ3qzOhPjkFHLQ==",
+        "requested": "[0.3.17, )",
+        "resolved": "0.3.17",
+        "contentHash": "HECDgw7bkEyZS1rK5EtW9ZA4i2xBQZnBmnAzwHS9C2s/yxJpkCtgo71UMyhgQtJW5XFX5msBS9AgiHgzMEf5RA==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
@@ -107,15 +107,15 @@
       },
       "Silksong.GameLibs": {
         "type": "Direct",
-        "requested": "[1.1.0-silksong1.0.29315, )",
-        "resolved": "1.1.0-silksong1.0.29315",
-        "contentHash": "HHAt52uzuBXi8cn90/D7WC7YEptcW9yST5fo43lThzRaN6d/TLiXhy7d1Cv3UyACTnryKqINSYPqa2hSbLR+Qg=="
+        "requested": "[1.2.0-silksong1.1.33502, )",
+        "resolved": "1.2.0-silksong1.1.33502",
+        "contentHash": "GDjvQejVUzSPYhdj3I9eMWXK12P6f+hMzOYF8Jczj57d1ZZTQgUBc2P4AIQC4vC+1nzU+1JuRnsI+TsiK8F+Rw=="
       },
       "Silksong.PrepatcherPlugin": {
         "type": "Direct",
-        "requested": "[1.4.0, )",
-        "resolved": "1.4.0",
-        "contentHash": "LvPs6okxm1z53RWo32XA7S3GUYWCK2n950ab7XOjp03m2Hcmus1q5tN5NCX3h0cN+k8yzM6C3BevF0SScNyDwQ==",
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "88wIsfdY+4yQE3NwDj2DCpmnXOWuVUCpht3ubUw59mQxLXTbI+J6cRz4WYQt0qGdGITvXDx+TZLLLegdBmYpIQ==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
@@ -149,8 +149,8 @@
       },
       "AssetsTools.NET": {
         "type": "Transitive",
-        "resolved": "3.0.4",
-        "contentHash": "NqYy5UIucwKwdkpamFTi8lr53hD+V8qQmbHzztQj1v4Pq1G4TjNlpkUWOhktTLBqBm4aPRaAkpFgB+3TDEuomw=="
+        "resolved": "3.0.6",
+        "contentHash": "DzlPf65HFhPuMK36d1aLWDtspHgrIBiocSEf9qq3EITtj+EshgpuWeuW6ORTwMGlGS/0lheYpfSMkWFn7P35Tg=="
       },
       "BepInEx.BaseLib": {
         "type": "Transitive",
@@ -174,8 +174,8 @@
       },
       "MonoDetour": {
         "type": "Transitive",
-        "resolved": "0.7.13",
-        "contentHash": "A1v0WMKfTbRv3O1l6Myel56AGWfC1SRaXvkXqhLgHL31sttxwMww/ncJS9jpsclqs4hPx8zqcM29AkrqM8WDAg==",
+        "resolved": "0.7.19",
+        "contentHash": "MD/qKJ3aFKgZ4hcSn6+UEaNpla0vEjzsPI0uwBiKc5rT2eoQb2VDmxWxK6iE+xrDCUPyl8FqePzUheh/b2xNAQ==",
         "dependencies": {
           "MonoMod.RuntimeDetour": "21.12.13.1"
         }
