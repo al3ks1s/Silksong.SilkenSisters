@@ -12,7 +12,5 @@
     as a library to NuGet, this version will also be used as the package version.
     -->
     <Version>0.4.9</Version>
-	  <NeutralLanguage>EN</NeutralLanguage>
   </PropertyGroup>
-
 </Project>

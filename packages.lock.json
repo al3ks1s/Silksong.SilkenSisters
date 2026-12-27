@@ -2,17 +2,6 @@
   "version": 1,
   "dependencies": {
     ".NETStandard,Version=v2.1": {
-      "al3ks1sCore": {
-        "type": "Direct",
-        "requested": "[0.1.3, )",
-        "resolved": "0.1.3",
-        "contentHash": "XxwokULfjqT3ksCtdgRWNqMirYaI/rdv1Wt0G4T54rDBThDLpx7RT0ZtJPzIRLk79++RfF4vlnxrc9PA4YJQag==",
-        "dependencies": {
-          "BepInEx.Core": "5.4.21",
-          "HarmonyX": "2.9.0",
-          "UnityEngine.Modules": "6000.0.50"
-        }
-      },
       "BepInEx.Analyzers": {
         "type": "Direct",
         "requested": "[1.0.8, )",
@@ -53,9 +42,9 @@
       },
       "Microsoft.Unity.Analyzers": {
         "type": "Direct",
-        "requested": "[1.26.0, )",
-        "resolved": "1.26.0",
-        "contentHash": "lU4QRpGxzwBGkDJs86Q18CwhiqigssQrItJFr+c1Ijra35Y/uTwV/bRiSIYcXSaWl9RsXCi6dqG4xVAXb9sCtQ=="
+        "requested": "[1.28.0, )",
+        "resolved": "1.28.0",
+        "contentHash": "UB8Sy27yFLqahBULPI7NmJbsV8B+6fTqOWRYgVhPSRE3XGMEfrWwBDLv2W1TqIrvrh6QQ1DBSJIhCYejNviXaQ=="
       },
       "Silksong.AssetHelper": {
         "type": "Direct",
@@ -107,7 +96,7 @@
       },
       "Silksong.GameLibs": {
         "type": "Direct",
-        "requested": "[1.2.0-silksong1.1.33502, )",
+        "requested": "[*-*, )",
         "resolved": "1.2.0-silksong1.1.33502",
         "contentHash": "GDjvQejVUzSPYhdj3I9eMWXK12P6f+hMzOYF8Jczj57d1ZZTQgUBc2P4AIQC4vC+1nzU+1JuRnsI+TsiK8F+Rw=="
       },
@@ -135,9 +124,9 @@
       },
       "UnityEngine.Modules": {
         "type": "Direct",
-        "requested": "[6000.0.50, )",
-        "resolved": "6000.0.50",
-        "contentHash": "hEFz1r4NGzeYXPY2yPh+/btcnwVB6EnEeRjDMCVNi19PD7VvRMvJeu46x1dNH9jYkT0B/ZXuyMBYiuI7YlRnKw=="
+        "requested": "[6000.0.61, )",
+        "resolved": "6000.0.61",
+        "contentHash": "+F5WvEBlcGPOvrDVLhMa/7QI0YK3Xv4epxPWVWuHoBTyqjekloDqSNp8029OaZk7iEdq3ZI9Uf72Ixl7yRfoIw=="
       },
       "AssetHelperLib": {
         "type": "Transitive",
